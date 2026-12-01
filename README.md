@@ -1,6 +1,6 @@
-# <img src="https://i.imgur.com/23pNcXJ.png" width="32"> Kickerino for Android
-## THE ONLY OFFICIAL SOURCE OF KICKERINO: https://kickerino.app/ | DOMAIN .com is a scam
-## DOWNLOAD ON GOOGLE PLAY: https://play.google.com/store/apps/details?id=com.Kickerino
+# <img src="https://i.imgur.com/23pNcXJ.png" width="32"> Chatino for Android
+## THE ONLY OFFICIAL SOURCE OF KICKERINO: https://chatino.org/
+## DOWNLOAD ON GOOGLE PLAY: https://play.google.com/store/apps/details?id=com.Chatino
 
 An Android chat client for [Kick.com](https://kick.com) with 7TV support — an
 Android port of the [Desktop Kickerino](https://github.com/CarlBraun/Kickerino).
