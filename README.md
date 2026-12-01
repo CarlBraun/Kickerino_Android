@@ -1,4 +1,4 @@
-# <img src="https://i.imgur.com/23pNcXJ.png" width="32"> Chatino for Android
+# <img src="https://i.imgur.com/OQ0EG0z.png" width="32"> Chatino for Android
 ## THE ONLY OFFICIAL SOURCE OF KICKERINO: https://chatino.org/
 ## DOWNLOAD ON GOOGLE PLAY: https://play.google.com/store/apps/details?id=com.Chatino
 
