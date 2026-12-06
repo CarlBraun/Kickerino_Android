@@ -1,5 +1,5 @@
 # <img src="https://i.imgur.com/uLoE6AB.png" width="32"> Chatino for Android
-## THE ONLY OFFICIAL SOURCE OF KICKERINO: https://chatino.org/
+## THE ONLY OFFICIAL SOURCE OF Chatino: https://chatino.org/
 ## DOWNLOAD ON GOOGLE PLAY: https://play.google.com/store/apps/details?id=com.Chatino
 
 An Android chat client for [Kick.com](https://kick.com) with 7TV support — an
